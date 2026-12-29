@@ -1,96 +1,95 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="zh-CN">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tickward — 一面守界，一面擒机 | Terminus 持仓风控 + Occasio 试错仓</title>
-    <meta name="description" content="Tickward，守着每一个 tick：一面守界，Terminus 做跨券商股票+期权持仓风控与复盘；一面擒机，Occasio 给末日期权试错仓定预算、盯规则、做复盘。你定规则，它执行纪律。只读，不下单，不荐股。">
-    <link rel="stylesheet" href="styles/main.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080a0d">
+  <meta name="description" content="Tickward 守着每一个 tick：Terminus 守界，Occasio 擒机。跨券商持仓风控与规则监控，只读不下单。">
+  <meta property="og:title" content="Tickward — 一面守界，一面擒机">
+  <meta property="og:description" content="跨券商股票与期权持仓风控、规则监控和复盘。只读，不下单，不荐股。">
+  <meta property="og:type" content="website">
+  <title>Tickward — 一面守界，一面擒机</title>
+  <link rel="icon" href="assets/favicon.ico" sizes="any">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/icon-180.png">
+  <link rel="stylesheet" href="styles/main.css">
 </head>
 <body>
-    <header class="site-header">
-        <nav class="container navbar">
-            <div class="logo">Tickward</div>
-            <div class="nav-links">
-                <a href="#modules">双模块</a>
-                <a href="#pricing">定价</a>
-                <a href="#brokers" class="cta-nav">支持券商</a>
-            </div>
-        </nav>
-    </header>
+  <div class="noise" aria-hidden="true"></div>
+  <header class="site-header">
+    <nav class="nav container" aria-label="主导航">
+      <a class="brand" href="#top" aria-label="Tickward 首页"><img src="assets/icon.svg" alt=""><span>Tickward</span></a>
+      <div class="nav-links">
+        <a href="#modules">双面</a><a href="#how-it-works">怎么工作</a><a href="#pricing">定价</a>
+      </div>
+      <a class="button button-small button-outline" href="https://tickward.trade/login">开始使用 <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
 
-    <main>
-        <section class="hero container">
-            <h1>一面守界，一面擒机</h1>
-            <p class="tagline">Tickward 守着每一个 tick：<strong>Terminus 守界</strong>——跨券商股票+期权持仓风控、到点提醒、事后复盘，界限定了就不许挪；<strong>Occasio 擒机</strong>——给末日期权试错仓定预算、盯规则、熔断复盘。你定规则，它执行纪律。只读，不下单，不荐股。</p>
-            <div class="hero-cta">
-                <a href="#brokers" class="btn btn-primary">查看支持券商</a>
-            </div>
-        </section>
+  <main id="top">
+    <section class="hero chapter" aria-labelledby="hero-title">
+      <div class="hero-grid container">
+        <div class="hero-copy reveal">
+          <p class="eyebrow"><span class="pulse-dot"></span> READ-ONLY RISK INTELLIGENCE</p>
+          <h1 id="hero-title">一面守界，<br><em>一面擒机。</em></h1>
+          <p class="hero-lede">Tickward 守着每一个 tick。把跨券商的持仓、规则和复盘，收进一条清晰的纪律链。</p>
+          <div class="hero-actions"><a class="button button-primary" href="https://tickward.trade/login">开始使用 <span aria-hidden="true">↗</span></a><a class="text-link" href="#modules">认识两面 <span aria-hidden="true">↓</span></a></div>
+          <p class="hero-note">只读连接券商 · 不下单 · 不荐股 · 不预测方向</p>
+        </div>
+        <div class="hero-visual reveal reveal-delay" aria-label="Tickward 双模块示意图">
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <div class="hero-mark"><img src="assets/icon.svg" alt="Tickward 图标"><span>every tick<br>has a boundary</span></div>
+          <div class="signal signal-top"><span>TERM / 01</span><strong>界限在线</strong><i></i></div>
+          <div class="signal signal-bottom"><span>OCC / 02</span><strong>规则待命</strong><i></i></div>
+          <div class="crosshair" aria-hidden="true"><span></span><span></span></div>
+        </div>
+      </div>
+      <div class="scroll-cue" aria-hidden="true"><span></span>向下探索</div>
+    </section>
 
+    <section class="statement chapter" aria-label="产品定位">
+      <div class="container statement-inner reveal"><p class="eyebrow">THE TICKWARD METHOD</p><h2>看清，设界，<br><span>然后复盘。</span></h2><p>不是替你做决定，而是让你的决定有边界、有记录、能回看。</p></div>
+    </section>
 
-        <section class="pain-points container section">
-            <h2>常见挑战</h2>
-            <div class="grid scenarios-grid">
-                <div class="card"><h3>临近到期盈利没走</h3><p>期权接近行权日，账面浮盈但缺乏及时提醒，错过离场窗口。</p></div>
-                <div class="card"><h3>跨周末吃 Theta</h3><p>持仓跨越周末或长假，时间衰减消蚀，风险敞口扩大。</p></div>
-                <div class="card"><h3>浮亏摊低</h3><p>持仓浮亏后补仓，缺乏预算管制和事后复盘。</p></div>
-                <div class="card"><h3>单票过重</h3><p>个别头寸占比过大，波动风险聚中，缺乏预警机制。</p></div>
-            </div>
-        </section>
+    <section class="modules chapter" id="modules" aria-labelledby="modules-title">
+      <div class="container">
+        <div class="section-intro reveal"><p class="eyebrow">TWO SIDES OF DISCIPLINE</p><h2 id="modules-title">守界与擒机，<br>分开讲清楚。</h2><p>两套模块，共用一条只读连接；各自负责，不互相越界。</p></div>
+        <div class="module-list">
+          <article class="module module-terminus reveal" id="terminus">
+            <div class="module-number">01 / TERMINUS</div><div class="module-art" aria-hidden="true"><div class="ring ring-a"></div><div class="ring ring-b"></div><span class="art-label">BOUNDARY<br>CHECK</span><span class="art-line"></span></div>
+            <div class="module-content"><p class="module-kicker">守界 · 让失效线保持原位</p><h3>Terminus</h3><p class="module-lede">把股票与期权持仓放到同一张只读地图上。仓位、失效线和到期日，不再散落在不同券商和笔记里。</p><ul class="feature-list"><li>跨券商股票 + 期权持仓聚合</li><li>仓位集中、摊低、财报与到期提醒</li><li>你写下的失效线，变成持续检查</li><li>每一次提醒，都留下可回看的决策卡</li></ul><a class="text-link" href="https://tickward.trade/login">进入 Terminus <span aria-hidden="true">↗</span></a></div>
+          </article>
+          <article class="module module-occasio reveal" id="occasio">
+            <div class="module-number">02 / OCCASIO</div><div class="module-art" aria-hidden="true"><div class="target target-a"></div><div class="target target-b"></div><span class="art-label">RULE<br>MONITOR</span><span class="art-line"></span></div>
+            <div class="module-content"><p class="module-kicker">擒机 · 让试错留在预算内</p><h3>Occasio</h3><p class="module-lede">给自定规则的策略监控一个明确预算。可以试错，但每一笔都有上限、熔断和复盘。</p><ul class="feature-list"><li>单笔上限、每日预算与笔数规则</li><li>连亏熔断，触发提醒而不是追单</li><li>每笔试错自动记录，复盘时看见上下文</li><li>订阅 + 积分，按监控计划计费</li></ul><a class="text-link" href="https://tickward.trade/login">进入 Occasio <span aria-hidden="true">↗</span></a></div>
+          </article>
+        </div>
+        <p class="section-footnote reveal"><span class="tiny-mark">+</span> Tickward 是观察、提醒与复盘工具。它只读，不下单；不荐股，也不预测方向。</p>
+      </div>
+    </section>
 
-        <section class="features container section" id="modules">
-            <h2>双模块：一守一擒</h2>
-            <div class="grid">
-                <div class="product-panel">
-                    <h3>Terminus · 守界</h3>
-                    <p>罗马边界之神，连朱庇特都搬不动他。跨券商持仓风控：仓位看得清，界限守得住。</p>
-                    <ul class="feature-list">
-                        <li>跨券商股票+期权持仓聚合</li>
-                        <li>趋势健康度 / 相对强度 / 失效价检查</li>
-                        <li>摊低检测、单票过重、财报临近提醒</li>
-                        <li>到期提醒与头寸复盘</li>
-                    </ul>
-                </div>
-                <div class="product-panel">
-                    <h3>Occasio · 擒机</h3>
-                    <p>机会女神的试错仓。末日期权可以赌，但要有预算、有规则、有记录。</p>
-                    <ul class="feature-list">
-                        <li>单笔上限 / 每日预算与笔数 / 目标倍数</li>
-                        <li>连亏熔断，脚本监控提醒</li>
-                        <li>每笔试错自动记录与复盘</li>
-                        <li>订阅 + 积分，按监控计划计费</li>
-                    </ul>
-                </div>
-            </div>
-            <p>两个模块共用同一套只读券商连接：Terminus 看清总仓位守住界限，Occasio 在预算内试错，互不越界。</p>
-        </section>
+    <section class="workflow chapter" id="how-it-works" aria-labelledby="workflow-title">
+      <div class="container">
+        <div class="section-intro reveal"><p class="eyebrow">THE LOOP</p><h2 id="workflow-title">一条只读的<br><span>纪律链。</span></h2><p>从连接到复盘，每一步都由你决定；Tickward 只负责持续看守。</p></div>
+        <ol class="workflow-list">
+          <li class="workflow-step reveal"><span class="step-no">01</span><div><h3>只读连接券商</h3><p>授权持仓、账户和成交的读取权限。不申请交易权限，不触碰下单。</p></div><span class="step-symbol">↘</span></li>
+          <li class="workflow-step reveal"><span class="step-no">02</span><div><h3>写下你的规则</h3><p>把失效线、仓位上限、试错预算和熔断条件，变成可以持续检查的规则。</p></div><span class="step-symbol">↘</span></li>
+          <li class="workflow-step reveal"><span class="step-no">03</span><div><h3>收到提醒与复盘</h3><p>在规则被触碰时提醒你，事后把当时的持仓、规则与决定放回同一张卡里。</p></div><span class="step-symbol">✓</span></li>
+        </ol>
+      </div>
+    </section>
 
-        <section class="pricing container section" id="pricing">
-            <h2>定价</h2>
-            <div class="pricing-grid">
-                <div class="pricing-card"><span class="plan-name">Free</span><span class="plan-price">$0<small>/月</small></span><span class="early-access">Early Access</span></div>
-                <div class="pricing-card"><span class="plan-name">Pro</span><span class="plan-price">$29<small>/月</small></span><span class="early-access">Early Access</span></div>
-                <div class="pricing-card"><span class="plan-name">Elite</span><span class="plan-price">$49<small>/月</small></span><span class="early-access">Early Access</span></div>
-            </div>
-            <p>Terminus 按订阅分档（券商连接数）；Occasio 订阅 + 积分，积分按监控计划数与时长计，不按交易次数。</p>
-        </section>
+    <section class="pricing chapter" id="pricing" aria-labelledby="pricing-title">
+      <div class="container pricing-layout"><div class="section-intro reveal"><p class="eyebrow">CLEAR TERMS</p><h2 id="pricing-title">订阅你的<br><span>监控边界。</span></h2><p>早期版本按实际使用的监控能力计费，不按交易次数。具体额度会在登录后清楚展示。</p></div><div class="price-table reveal"><div class="price-row price-head"><span>方案</span><span>适合</span><span>价格</span></div><div class="price-row"><strong>Free</strong><span>开始建立只读连接</span><b>$0 <small>/ 月</small></b></div><div class="price-row featured"><strong>Pro</strong><span>更多券商与监控规则</span><b>$29 <small>/ 月</small></b></div><div class="price-row"><strong>Elite</strong><span>更完整的复盘与计划额度</span><b>$49 <small>/ 月</small></b></div><p class="price-note">Early access 期间，额度与支持券商会持续增加。</p></div></div>
+    </section>
 
-        <section class="section" id="brokers">
-            <div class="container">
-                <h2>支持券商</h2>
-                <p>首批只读接入长桥（Longbridge）与 Alpaca：OAuth 只读授权，不申请交易权限，不下单、不荐股。</p>
-                <div class="grid">
-                    <div class="card"><h3>长桥 Longbridge</h3><p>股票 + 期权持仓、成交与账户只读同步。</p></div>
-                    <div class="card"><h3>Alpaca</h3><p>股票 + 期权持仓、成交与账户只读同步。</p></div>
-                </div>
-            </div>
-        </section>
-    </main>
+    <section class="about chapter" id="about" aria-labelledby="about-title"><div class="container about-grid"><div class="section-intro reveal"><p class="eyebrow">A QUIET INSTRUMENT</p><h2 id="about-title">工具应该<br>站在决定之后。</h2></div><div class="about-copy reveal"><p>Tickward 不告诉你买什么、卖什么，或市场下一步会往哪里走。</p><p>它做的是把你已经写下的边界放在眼前：当规则被触碰，提醒到达；当事情过去，把上下文留下。</p><p class="about-disclaimer">所有投资都有风险。Tickward 提供信息整理、提醒与复盘工具，不构成投资建议。</p></div></div></section>
 
-    <footer class="container footer">
-        <p>&copy; 2026 Tickward（Terminus + Occasio）. 提醒、检查、复盘、记录、警告。只读，不下单，不荐股，不承诺收益。</p>
-    </footer>
+    <section class="faq chapter" id="faq" aria-labelledby="faq-title"><div class="container faq-layout"><div class="section-intro reveal"><p class="eyebrow">QUESTIONS, PLAINLY</p><h2 id="faq-title">先把边界<br><span>说清楚。</span></h2></div><div class="faq-list reveal"><details open><summary>Tickward 会下单吗？<span>+</span></summary><p>不会。Tickward 是只读工具，不申请交易权限，也不代替你执行任何交易。</p></details><details><summary>它会推荐股票或预测方向吗？<span>+</span></summary><p>不会。Tickward 不荐股、不预测市场方向，只根据你设定的规则整理信息并提醒。</p></details><details><summary>Terminus 和 Occasio 有什么不同？<span>+</span></summary><p>Terminus 负责现有持仓的风险边界与复盘；Occasio 负责自定策略监控、试错预算与熔断复盘。</p></details><details><summary>如何开始？<span>+</span></summary><p>点击“开始使用”，用只读权限连接支持的券商，然后先写下一条你最想守住的规则。</p></details></div></div></section>
 
+    <section class="final-cta chapter"><div class="container final-inner reveal"><img src="assets/icon.svg" alt="" class="final-icon"><p class="eyebrow">KEEP EVERY TICK IN VIEW</p><h2>你的边界，<br><em>从现在开始守住。</em></h2><a class="button button-primary" href="https://tickward.trade/login">开始使用 <span aria-hidden="true">↗</span></a><p>只读 · 不下单 · 不荐股 · 不预测方向</p></div></section>
+  </main>
+  <footer class="site-footer"><div class="container footer-inner"><a class="brand" href="#top"><img src="assets/icon.svg" alt=""><span>Tickward</span></a><p>一面守界，一面擒机。<br>只读风控与复盘工具。</p><div class="footer-links"><a href="#faq">FAQ</a><a href="https://tickward.trade/login">登录 ↗</a></div><small>© 2026 Tickward. All rights reserved.</small></div></footer>
+  <script src="scripts/main.js" defer></script>
 </body>
 </html>

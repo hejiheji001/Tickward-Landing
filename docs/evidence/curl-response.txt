@@ -1,0 +1,40 @@
+HTTP/1.0 200 OK
+Server: SimpleHTTP/0.6 Python/3.12.3
+Date: Tue, 29 Dec 2026 16:31:04 GMT
+Content-type: text/html
+Content-Length: 10848
+Last-Modified: Tue, 29 Dec 2026 16:27:07 GMT
+
+
+---
+HTTP/1.0 200 OK
+Server: SimpleHTTP/0.6 Python/3.12.3
+Date: Tue, 29 Dec 2026 16:31:04 GMT
+Content-type: image/vnd.microsoft.icon
+Content-Length: 2474
+Last-Modified: Tue, 29 Dec 2026 16:30:01 GMT
+
+
+---
+HTTP/1.0 200 OK
+Server: SimpleHTTP/0.6 Python/3.12.3
+Date: Tue, 29 Dec 2026 16:31:04 GMT
+Content-type: image/svg+xml
+Content-Length: 863
+Last-Modified: Tue, 29 Dec 2026 16:29:00 GMT
+
+
+
+{
+  "required": {
+    "一面守界": true,
+    "一面擒机": true,
+    "Terminus": true,
+    "Occasio": true,
+    "只读连接券商": true,
+    "定价": true,
+    "FAQ": true,
+    "https://tickward.trade/login": true
+  },
+  "bytes": 8631
+}

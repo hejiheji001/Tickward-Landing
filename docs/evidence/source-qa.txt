@@ -1,0 +1,7 @@
+
+---
+favicon-wiring:PASS
+
+---
+
+Browser capture status: UNAVAILABLE — no Chromium/Firefox/WebView backend installed.
