@@ -1,0 +1,61 @@
+<section class="modules chapter" id="modules" aria-labelledby="modules-title">
+    <div class="container">
+        <div class="section-intro reveal">
+            <p class="eyebrow">TWO SIDES OF DISCIPLINE</p>
+            <h2 id="modules-title">守界与擒机，<br>分开讲清楚。</h2>
+            <p>两套模块，共用一条授权连接；各自负责，不互相越界。</p>
+        </div>
+        <div class="module-list">
+            <article class="module module-terminus reveal" id="terminus">
+                <div class="module-number">01 / TERMINUS</div>
+                <div class="module-art" aria-hidden="true">
+                    <div class="ring ring-a"></div>
+                    <div class="ring ring-b"></div>
+                    <span class="art-label">BOUNDARY<br>CHECK</span>
+                    <span class="art-line"></span>
+                </div>
+                <div class="module-content">
+                    <p class="module-kicker">守界 · 让失效线保持原位</p>
+                    <h3>Terminus</h3>
+                    <p class="module-lede">把股票与期权持仓放到同一张风险地图上。仓位、失效线和到期日不再散落，并在你的边界内下单执行退出或调整。</p>
+                    <ul class="feature-list">
+                        <li>跨券商股票 + 期权持仓聚合与风险监控</li>
+                        <li>仓位集中、摊低、财报与到期提醒</li>
+                        <li>你写下的失效线，可触发或手动确认下单退出/调整</li>
+                        <li>每一次提醒与执行，都留下可回看的决策卡</li>
+                    </ul>
+                    <a class="text-link" href="@LoginUrl">进入 Terminus <span aria-hidden="true">↗</span></a>
+                </div>
+            </article>
+
+            <article class="module module-occasio reveal" id="occasio">
+                <div class="module-number">02 / OCCASIO</div>
+                <div class="module-art" aria-hidden="true">
+                    <div class="target target-a"></div>
+                    <div class="target target-b"></div>
+                    <span class="art-label">RULE<br>MONITOR</span>
+                    <span class="art-line"></span>
+                </div>
+                <div class="module-content">
+                    <p class="module-kicker">擒机 · 让试错留在预算内</p>
+                    <h3>Occasio</h3>
+                    <p class="module-lede">给自定规则的策略监控一个明确预算。可以试错，按你的规则下单执行，每一笔都有上限、熔断和复盘。</p>
+                    <ul class="feature-list">
+                        <li>单笔上限、每日预算与笔数规则</li>
+                        <li>按你设定的规则下单执行，支持手动确认与自动触发</li>
+                        <li>连亏熔断，及时止步而不是追单</li>
+                        <li>每笔试错自动记录，复盘时看见完整上下文</li>
+                    </ul>
+                    <a class="text-link" href="@LoginUrl">进入 Occasio <span aria-hidden="true">↗</span></a>
+                </div>
+            </article>
+        </div>
+        <p class="section-footnote reveal">
+            <span class="tiny-mark">+</span> Tickward 提供持仓风控、规则监控、授权下单与复盘工具。规则由你自定，交易权限由你授权；不荐股，也不预测方向。
+        </p>
+    </div>
+</section>
+
+@code {
+    [Parameter] public string LoginUrl { get; set; } = "https://tickward.trade/login";
+}

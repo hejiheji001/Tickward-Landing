@@ -1,0 +1,16 @@
+bin/
+obj/
+.git/
+.github/
+docs/
+assets/
+index.html
+styles/
+scripts/
+.dockerignore
+Dockerfile
+*.png
+*.jpg
+*.jpeg
+*.ico
+*.log

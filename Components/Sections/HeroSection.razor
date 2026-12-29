@@ -1,0 +1,38 @@
+<section class="hero chapter" aria-labelledby="hero-title">
+    <div class="hero-grid container">
+        <div class="hero-copy reveal">
+            <p class="eyebrow"><span class="pulse-dot"></span> RISK INTELLIGENCE &amp; EXECUTION</p>
+            <h1 id="hero-title">一面守界，<br><em>一面擒机。</em></h1>
+            <p class="hero-lede">Tickward 守着每一个 tick。把跨券商的持仓、规则和复盘，收进一条清晰的纪律链。</p>
+            <div class="hero-actions">
+                <a class="button button-primary" href="@LoginUrl">开始使用 <span aria-hidden="true">↗</span></a>
+                <a class="text-link" href="#modules">认识两面 <span aria-hidden="true">↓</span></a>
+            </div>
+            <p class="hero-note">用户授权连接与下单 · 自定规则 · 不荐股 · 不预测方向</p>
+        </div>
+        <div class="hero-visual reveal reveal-delay" aria-label="Tickward 双模块示意图">
+            <div class="orbit orbit-one"></div>
+            <div class="orbit orbit-two"></div>
+            <div class="hero-mark">
+                <img src="assets/icon.svg" alt="Tickward 图标">
+                <span>every tick<br>has a boundary</span>
+            </div>
+            <div class="signal signal-top"><span>TERM / 01</span><strong>界限在线</strong><i></i></div>
+            <div class="signal signal-bottom"><span>OCC / 02</span><strong>规则待命</strong><i></i></div>
+            <div class="crosshair" aria-hidden="true"><span></span><span></span></div>
+        </div>
+    </div>
+    <div class="scroll-cue" aria-hidden="true"><span></span>向下探索</div>
+</section>
+
+<section class="statement chapter" aria-label="产品定位">
+    <div class="container statement-inner reveal">
+        <p class="eyebrow">THE TICKWARD METHOD</p>
+        <h2>看清，设界，<br><span>然后复盘。</span></h2>
+        <p>规则由你写下，交易权限由你授权并可随时收回；让每一次执行有边界、有记录、能回看。</p>
+    </div>
+</section>
+
+@code {
+    [Parameter] public string LoginUrl { get; set; } = "https://tickward.trade/login";
+}

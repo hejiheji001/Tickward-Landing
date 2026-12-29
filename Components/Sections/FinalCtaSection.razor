@@ -1,0 +1,13 @@
+<section class="final-cta chapter" aria-label="开始使用">
+    <div class="container final-inner reveal">
+        <img src="assets/icon.svg" alt="" class="final-icon">
+        <p class="eyebrow">KEEP EVERY TICK IN VIEW</p>
+        <h2>你的边界，<br><em>从现在开始守住。</em></h2>
+        <a class="button button-primary" href="@LoginUrl">开始使用 <span aria-hidden="true">↗</span></a>
+        <p>授权连接与下单 · 自定规则 · 不荐股 · 不预测方向</p>
+    </div>
+</section>
+
+@code {
+    [Parameter] public string LoginUrl { get; set; } = "https://tickward.trade/login";
+}

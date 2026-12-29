@@ -1,0 +1,21 @@
+<header class="site-header">
+    <nav class="nav container" aria-label="主导航">
+        <a class="brand" href="#top" aria-label="Tickward 首页">
+            <img src="assets/icon.svg" alt="">
+            <span>Tickward</span>
+        </a>
+        <div class="nav-links">
+            <a href="#modules">双面</a>
+            <a href="#how-it-works">怎么工作</a>
+            <a href="#pricing">定价</a>
+            <a href="#faq">FAQ</a>
+        </div>
+        <a class="button button-small button-outline" href="@LoginUrl">
+            开始使用 <span aria-hidden="true">↗</span>
+        </a>
+    </nav>
+</header>
+
+@code {
+    [Parameter] public string LoginUrl { get; set; } = "https://tickward.trade/login";
+}

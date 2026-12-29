@@ -1,0 +1,25 @@
+<section class="about chapter" id="about" aria-labelledby="about-title">
+    <div class="container about-grid">
+        <div class="section-intro reveal">
+            <p class="eyebrow">A QUIET INSTRUMENT</p>
+            <h2 id="about-title">工具应该<br>站在决定之后。</h2>
+        </div>
+        <div class="about-copy reveal">
+            <p>Tickward 不告诉你买什么、卖什么，或市场下一步会往哪里走。</p>
+            <p>它做的是把你已经写下的边界放在眼前：当规则被触碰，提醒到达或按你的授权执行；当事情过去，把上下文留下。</p>
+            @if (!string.IsNullOrWhiteSpace(AnnouncementText))
+            {
+                <div class="announcement-slot" role="status" aria-label="公告">
+                    <span class="announcement-tag">@AnnouncementTag</span>
+                    <div>@AnnouncementText</div>
+                </div>
+            }
+            <p class="about-disclaimer">所有投资都有风险。Tickward 提供持仓风控、规则监控、授权下单与复盘工具，不构成投资建议。</p>
+        </div>
+    </div>
+</section>
+
+@code {
+    [Parameter] public string AnnouncementTag { get; set; } = "ANNOUNCEMENT";
+    [Parameter] public string AnnouncementText { get; set; } = "Early Access 开放中：支持授权连接券商账户，Terminus 与 Occasio 核心模块已上线。";
+}
